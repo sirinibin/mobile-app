@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "167837050767",
+    "project_id": "diploma-479f4",
+    "storage_bucket": "diploma-479f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167837050767:android:330cb78acc54d99cc3cdfa",
+        "android_client_info": {
+          "package_name": "com.smartcityguide.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDb2m0sswRYsvWhEVYsoTuba0m2SwJkyrg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
